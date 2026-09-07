@@ -1,0 +1,2071 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta
+    name="description"
+    content="Earlnis Willan A. Pajo — Aspiring Freelance Web Developer."
+  >
+
+  <title>Earlnis Willan A. Pajo | Web Developer</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  >
+
+  <link rel="stylesheet" href="styles/style.css">
+
+  <!-- =====================================================
+       PROJECT IMAGE FIX
+       Shows the COMPLETE screenshots without cropping
+  ====================================================== -->
+  <style>
+
+    .project-image {
+      position: relative !important;
+      display: block !important;
+
+      width: 100% !important;
+
+      height: auto !important;
+
+      aspect-ratio: 2.16 / 1 !important;
+
+      overflow: hidden !important;
+
+      background: #071a22 !important;
+    }
+
+
+    .project-image > img {
+      display: block !important;
+
+      width: 100% !important;
+
+      height: 100% !important;
+
+      min-height: 0 !important;
+
+      max-width: 100% !important;
+
+      object-fit: contain !important;
+
+      object-position: center center !important;
+
+      border-radius: 0 !important;
+    }
+
+
+    .project-image > p {
+      position: absolute !important;
+
+      right: 10px !important;
+
+      left: auto !important;
+
+      bottom: 10px !important;
+
+      z-index: 5 !important;
+
+      margin: 0 !important;
+
+      padding: 5px 9px !important;
+
+      border-radius: 999px !important;
+
+      background: rgba(7, 26, 28, 0.82) !important;
+
+      color: #ffffff !important;
+
+      font-size: 7px !important;
+    }
+
+
+    @media (max-width: 700px) {
+
+      .project-image {
+        height: auto !important;
+
+        aspect-ratio: 2.16 / 1 !important;
+      }
+
+
+      .project-image > img {
+        width: 100% !important;
+
+        height: 100% !important;
+
+        min-height: 0 !important;
+
+        object-fit: contain !important;
+      }
+
+    }
+
+  </style>
+
+</head>
+
+
+<body>
+
+
+  <!-- =====================================================
+       SKIP LINK
+  ====================================================== -->
+
+  <a
+    class="skip-link"
+    href="#main-content"
+  >
+    Skip to content
+  </a>
+
+
+
+  <!-- =====================================================
+       HEADER
+  ====================================================== -->
+
+  <header class="site-header">
+
+    <nav
+      class="container nav"
+      aria-label="Main navigation"
+    >
+
+
+      <a
+        class="brand"
+        href="#home"
+        aria-label="Earlnis Pajo home"
+      >
+        EP<span>.</span>
+      </a>
+
+
+
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="primary-menu"
+        aria-label="Open navigation menu"
+      >
+
+        <span></span>
+        <span></span>
+
+      </button>
+
+
+
+      <div
+        class="nav-menu"
+        id="primary-menu"
+      >
+
+        <a
+          class="nav-link active"
+          href="#home"
+        >
+          Home
+        </a>
+
+
+        <a
+          class="nav-link"
+          href="#about"
+        >
+          About
+        </a>
+
+
+        <a
+          class="nav-link"
+          href="#skills"
+        >
+          Skills
+        </a>
+
+
+        <a
+          class="nav-link"
+          href="#certificates"
+        >
+          Certificate
+        </a>
+
+
+        <a
+          class="nav-link"
+          href="#work"
+        >
+          Work
+        </a>
+
+
+        <a
+          class="nav-link nav-contact"
+          href="#contact"
+        >
+          Let's talk
+
+          <span aria-hidden="true">
+            ↗
+          </span>
+
+        </a>
+
+      </div>
+
+    </nav>
+
+  </header>
+
+
+
+  <!-- =====================================================
+       MAIN
+  ====================================================== -->
+
+  <main id="main-content">
+
+
+
+    <!-- ===================================================
+         HERO
+    ==================================================== -->
+
+    <section
+      class="hero"
+      id="home"
+    >
+
+
+      <div
+        class="hero-shape hero-shape-left"
+        aria-hidden="true"
+      ></div>
+
+
+      <div
+        class="hero-shape hero-shape-right"
+        aria-hidden="true"
+      ></div>
+
+
+      <div
+        class="hero-ring"
+        aria-hidden="true"
+      ></div>
+
+
+
+      <!-- HERO CODE PANELS -->
+
+      <div
+        class="hero-code-panels"
+        aria-hidden="true"
+      >
+
+
+        <div class="hero-code-panel panel-left">
+
+          <span class="code-dot"></span>
+          <span class="code-dot"></span>
+          <span class="code-dot"></span>
+
+
+          <pre><span class="code-keyword">import</span> { <span class="code-function">useState</span> } <span class="code-keyword">from</span> <span class="code-string">'react'</span>;
+<span class="code-keyword">import</span> <span class="code-string">'./portfolio.css'</span>;
+
+<span class="code-keyword">function</span> <span class="code-function">Portfolio</span>() {
+
+  <span class="code-keyword">const</span> [menuOpen, setMenuOpen] =
+    <span class="code-function">useState</span>(<span class="code-value">false</span>);
+
+  <span class="code-keyword">const</span> skills = [
+    <span class="code-string">'HTML'</span>,
+    <span class="code-string">'CSS'</span>,
+    <span class="code-string">'JavaScript'</span>
+  ];
+
+  <span class="code-keyword">return</span> (
+
+    <span class="code-tag">&lt;main</span>
+      <span class="code-attribute">className</span>=<span class="code-string">"portfolio"</span>
+    <span class="code-tag">&gt;</span>
+
+      <span class="code-tag">&lt;nav&gt;</span>
+
+        {skills.<span class="code-function">map</span>((skill) =&gt; (
+
+          <span class="code-tag">&lt;a</span>
+            <span class="code-attribute">href</span>={`#${skill}`}
+          <span class="code-tag">&gt;</span>
+
+            {skill}
+
+          <span class="code-tag">&lt;/a&gt;</span>
+
+        ))}
+
+      <span class="code-tag">&lt;/nav&gt;</span>
+
+    <span class="code-tag">&lt;/main&gt;</span>
+
+  );
+
+}</pre>
+
+        </div>
+
+
+
+        <div class="hero-code-panel panel-right">
+
+
+          <pre><span class="code-keyword">const</span> developer = {
+
+  <span class="code-property">name</span>:
+    <span class="code-string">'Earlnis Willan A. Pajo'</span>,
+
+  <span class="code-property">role</span>:
+    <span class="code-string">'Web Developer'</span>,
+
+  <span class="code-property">skills</span>: [
+    <span class="code-string">'Java'</span>,
+    <span class="code-string">'Spring Boot'</span>,
+    <span class="code-string">'Node.js'</span>
+  ],
+
+  <span class="code-property">available</span>:
+    <span class="code-value">true</span>
+};
+
+
+app.<span class="code-function">get</span>(
+  <span class="code-string">'/api/projects'</span>,
+
+  <span class="code-keyword">async</span> (req, res) =&gt; {
+
+    <span class="code-keyword">const</span> projects =
+      <span class="code-keyword">await</span>
+      portfolio.<span class="code-function">findAll</span>({
+        <span class="code-property">order</span>: [[
+          <span class="code-string">'createdAt'</span>,
+          <span class="code-string">'DESC'</span>
+        ]]
+      });
+
+
+    res.<span class="code-function">status</span>(
+      <span class="code-number">200</span>
+    ).<span class="code-function">json</span>({
+
+      <span class="code-property">success</span>:
+        <span class="code-value">true</span>,
+
+      <span class="code-property">data</span>:
+        projects
+
+    });
+
+  }
+);</pre>
+
+        </div>
+
+      </div>
+
+
+
+      <!-- AVAILABILITY -->
+
+      <div class="hero-availability">
+
+        <span class="status-dot"></span>
+
+        Available for new opportunities
+
+      </div>
+
+
+
+      <!-- HERO ACTIONS -->
+
+      <div class="hero-actions hero-side-actions">
+
+        <a
+          class="button button-primary"
+          href="#contact"
+        >
+          Contact Me
+        </a>
+
+
+        <a
+          class="button button-ghost"
+          href="#work"
+        >
+          View My Work
+        </a>
+
+      </div>
+
+
+
+      <!-- HERO CENTER -->
+
+      <div class="hero-center reveal">
+
+
+        <div class="hero-portrait">
+
+          <img
+            src="54baf266-6654-4618-b451-08c824c270c7.jpg"
+            alt="Earlnis Willan A. Pajo"
+          >
+
+        </div>
+
+
+
+        <!-- TECHNOLOGIES -->
+
+        <div
+          class="tech-strip"
+          aria-label="Technology skills"
+        >
+
+
+          <img
+            src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg"
+            alt="HTML5"
+            title="HTML5"
+          >
+
+
+          <img
+            src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg"
+            alt="CSS3"
+            title="CSS3"
+          >
+
+
+          <img
+            src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg"
+            alt="JavaScript"
+            title="JavaScript"
+          >
+
+
+          <img
+            src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg"
+            alt="Java"
+            title="Java"
+          >
+
+
+          <img
+            src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg"
+            alt="Spring Boot"
+            title="Spring Boot"
+          >
+
+
+          <img
+            src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original-wordmark.svg"
+            alt="Node.js"
+            title="Node.js"
+          >
+
+
+          <img
+            src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/express/express-original.svg"
+            alt="Express.js"
+            title="Express.js"
+          >
+
+
+          <img
+            src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg"
+            alt="PHP"
+            title="PHP"
+          >
+
+
+          <img
+            src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg"
+            alt="MySQL"
+            title="MySQL"
+          >
+
+
+          <img
+            src="phpmyadmin logo.jpg"
+            alt="phpMyAdmin"
+            title="phpMyAdmin"
+          >
+
+
+          <img
+            src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg"
+            alt="Git"
+            title="Git"
+          >
+
+
+          <img
+            src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg"
+            alt="GitHub"
+            title="GitHub"
+          >
+
+        </div>
+
+
+
+        <h1>
+
+          Hi, I'm
+
+          <span>
+            Earlnis Willan
+          </span>
+
+          A. Pajo.
+
+        </h1>
+
+
+        <p class="hero-role">
+          Aspiring Freelance Web Developer
+        </p>
+
+
+        <p class="hero-copy">
+
+          I build clean, responsive, and functional websites<br>
+
+          using modern web technologies.
+
+        </p>
+
+      </div>
+
+    </section>
+
+
+
+    <!-- ===================================================
+         INTRO STRIP
+    ==================================================== -->
+
+    <section class="section intro-strip">
+
+      <div class="container">
+
+        <p>
+
+          I create
+
+          <strong>
+            clean, responsive, and functional websites
+          </strong>
+
+          while continuously developing my skills
+          in modern web technologies.
+
+        </p>
+
+
+        <span>
+          SCROLL TO EXPLORE ↓
+        </span>
+
+      </div>
+
+    </section>
+
+
+
+    <!-- ===================================================
+         ABOUT
+    ==================================================== -->
+
+    <section
+      class="section"
+      id="about"
+    >
+
+
+      <div
+        class="about-orbit about-orbit-left"
+        aria-hidden="true"
+      ></div>
+
+
+      <div
+        class="about-orbit about-orbit-right"
+        aria-hidden="true"
+      ></div>
+
+
+      <div
+        class="about-dots"
+        aria-hidden="true"
+      >
+
+        <span></span>
+        <span></span>
+        <span></span>
+
+      </div>
+
+
+
+      <div class="container about-layout">
+
+
+        <div class="about-intro reveal">
+
+
+          <p class="about-badge">
+
+            <span></span>
+
+            01 / INTRO
+
+          </p>
+
+
+          <h2>
+
+            Thoughtful development,<br>
+
+            one project at a time.
+
+          </h2>
+
+
+
+          <div class="client-proof">
+
+
+            <div
+              class="client-avatars"
+              aria-hidden="true"
+            >
+
+              <img src="picture 1.webp" alt="">
+              <img src="picture 2.webp" alt="">
+              <img src="picture 3.webp" alt="">
+              <img src="picture 4.webp" alt="">
+
+            </div>
+
+
+            <p>
+
+              Trusted by clients<br>
+
+              around the world
+
+            </p>
+
+          </div>
+
+
+
+          <div class="about-availability">
+
+            <span></span>
+
+            Available for new projects
+
+            <a href="#contact">
+
+              Let's talk
+
+              <b>→</b>
+
+            </a>
+
+          </div>
+
+        </div>
+
+
+
+        <div class="about-content reveal">
+
+
+          <p class="large-copy">
+
+            I'm an aspiring freelance web developer focused on turning ideas into practical, polished
+
+            <em>
+              web experiences.
+            </em>
+
+          </p>
+
+
+          <p>
+
+            My approach is grounded in learning by building.
+
+            I continue sharpening my skills across frontend
+            and backend development while creating websites
+            that are clear, responsive, and useful.
+
+          </p>
+
+
+          <a
+            class="about-cta"
+            href="#contact"
+          >
+
+            Start a conversation
+
+            <span>
+              →
+            </span>
+
+          </a>
+
+
+
+          <div class="about-tech">
+
+            <p>
+              TECH I WORK WITH
+            </p>
+
+
+            <div>
+
+
+              <span>
+
+                <img
+                  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg"
+                  alt=""
+                >
+
+                HTML
+
+              </span>
+
+
+              <span>
+
+                <img
+                  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg"
+                  alt=""
+                >
+
+                CSS
+
+              </span>
+
+
+              <span>
+
+                <img
+                  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg"
+                  alt=""
+                >
+
+                JavaScript
+
+              </span>
+
+
+              <span>
+
+                <img
+                  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg"
+                  alt=""
+                >
+
+                Tailwind
+
+              </span>
+
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+
+    <!-- ===================================================
+         SKILLS
+    ==================================================== -->
+
+    <section
+      class="section skills-section"
+      id="skills"
+    >
+
+
+      <div
+        class="skills-glow skills-glow-left"
+        aria-hidden="true"
+      ></div>
+
+
+      <div
+        class="skills-glow skills-glow-right"
+        aria-hidden="true"
+      ></div>
+
+
+      <div
+        class="skills-dots skills-dots-left"
+        aria-hidden="true"
+      ></div>
+
+
+      <div
+        class="skills-dots skills-dots-right"
+        aria-hidden="true"
+      ></div>
+
+
+
+      <div class="container">
+
+
+        <div class="section-heading centered reveal">
+
+
+          <p class="skills-label">
+
+            <span></span>
+
+            02 / SKILLS &amp; TOOLKIT
+
+          </p>
+
+
+          <h2>
+
+            Technology with
+
+            <em>
+              purpose.
+            </em>
+
+          </h2>
+
+
+          <p>
+
+            I use a focused toolkit to build
+            and keep improving practical web solutions.
+
+          </p>
+
+        </div>
+
+
+
+        <div class="skills-grid">
+
+
+          <article class="skill-card reveal">
+
+            <span class="skill-number">
+              01
+            </span>
+
+
+            <div class="skill-icon icon-frontend">
+              &lt;/&gt;
+            </div>
+
+
+            <h3>
+              Frontend
+            </h3>
+
+
+            <p>
+              Building the visible, interactive parts of a website.
+            </p>
+
+
+            <ul>
+
+              <li>
+                HTML5
+              </li>
+
+              <li>
+                CSS3
+              </li>
+
+              <li>
+                JavaScript
+              </li>
+
+            </ul>
+
+          </article>
+
+
+
+          <article class="skill-card reveal">
+
+            <span class="skill-number">
+              02
+            </span>
+
+
+            <div class="skill-icon icon-backend">
+              ☷
+            </div>
+
+
+            <h3>
+              Backend
+            </h3>
+
+
+            <p>
+              Learning to build the logic behind useful web features.
+            </p>
+
+
+            <ul>
+
+              <li>Java</li>
+              <li>Spring Boot</li>
+              <li>Node.js</li>
+              <li>Express.js</li>
+              <li>PHP</li>
+
+            </ul>
+
+          </article>
+
+
+
+          <article class="skill-card reveal">
+
+            <span class="skill-number">
+              03
+            </span>
+
+
+            <div class="skill-icon icon-database">
+              ▱
+            </div>
+
+
+            <h3>
+              Database
+            </h3>
+
+
+            <p>
+              Working with structured data for web applications.
+            </p>
+
+
+            <ul>
+
+              <li>
+                MySQL
+              </li>
+
+              <li>
+                phpMyAdmin
+              </li>
+
+            </ul>
+
+          </article>
+
+
+
+          <article class="skill-card reveal">
+
+            <span class="skill-number">
+              04
+            </span>
+
+
+            <div class="skill-icon icon-tools">
+              ⚒
+            </div>
+
+
+            <h3>
+              Tools &amp; Environment
+            </h3>
+
+
+            <p>
+              Tools I use to build, manage, and work on projects.
+            </p>
+
+
+            <ul>
+
+              <li>
+                Git
+              </li>
+
+              <li>
+                GitHub
+              </li>
+
+              <li>
+                Ubuntu 22.04 LTS
+              </li>
+
+            </ul>
+
+          </article>
+
+
+        </div>
+
+
+
+        <div class="learning-banner reveal">
+
+          <span class="learning-star">
+            ☆
+          </span>
+
+
+          <p>
+
+            <b>
+              Always learning.
+            </b>
+
+            Always building.
+
+            <strong>
+              Always improving.
+            </strong>
+
+          </p>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+
+    <!-- ===================================================
+         CERTIFICATE
+    ==================================================== -->
+
+    <section
+      class="section certificates-section"
+      id="certificates"
+    >
+
+      <div class="container">
+
+
+        <div class="certificate-heading reveal">
+
+
+          <div>
+
+
+            <p class="certificate-label">
+
+              <span></span>
+
+              03 / CERTIFICATION
+
+            </p>
+
+
+            <h2>
+
+              Proof of
+
+              <em>
+                progress.
+              </em>
+
+            </h2>
+
+          </div>
+
+
+          <p>
+
+            Training and certifications that document
+            the skills I continue to build.
+
+          </p>
+
+        </div>
+
+
+
+        <div class="certificate-card reveal">
+
+
+          <div class="certificate-image-frame">
+
+            <img
+              src="certificate.png"
+              alt="Verified Certificate — Full Stack Web Development + AI - Level 0"
+            >
+
+          </div>
+
+
+
+          <div class="certificate-info">
+
+
+            <small>
+
+              LEARN TECHNOLOGY TODAY
+
+              <b>
+                /
+              </b>
+
+              01
+
+            </small>
+
+
+            <h3>
+
+              Full Stack Web Development + AI — Level 0
+
+            </h3>
+
+
+            <p>
+
+              Successfully completed the requirements
+              for the training, including Basics of Web
+              Development, VS Code, and 1 Real World Project.
+
+            </p>
+
+
+            <div class="certificate-meta">
+
+
+              <span>
+
+                Issued:
+                September 06, 2026
+
+              </span>
+
+
+              <span>
+
+                Certificate ID:
+
+                LTT-COURSE-2026-000064
+
+              </span>
+
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+
+    <!-- ===================================================
+         SERVICES
+    ==================================================== -->
+
+    <section
+      class="section"
+      id="services"
+    >
+
+
+      <div
+        class="services-glow services-glow-left"
+        aria-hidden="true"
+      ></div>
+
+
+      <div
+        class="services-glow services-glow-right"
+        aria-hidden="true"
+      ></div>
+
+
+      <div
+        class="services-dots services-dots-left"
+        aria-hidden="true"
+      ></div>
+
+
+      <div
+        class="services-dots services-dots-right"
+        aria-hidden="true"
+      ></div>
+
+
+
+      <div class="container">
+
+
+        <div class="services-heading reveal">
+
+
+          <p class="services-label">
+
+            <span></span>
+
+            03 / SERVICES
+
+          </p>
+
+
+          <h2>
+
+            How I can
+
+            <em>
+              help.
+            </em>
+
+          </h2>
+
+
+          <p>
+
+            End-to-end web solutions built with clean code,
+            thoughtful design,<br>
+            and the right tools.
+
+          </p>
+
+        </div>
+
+
+
+        <div class="services-list">
+
+
+          <article class="service-item reveal">
+
+            <span>
+              01
+            </span>
+
+
+            <div class="service-icon">
+              &lt;/&gt;
+            </div>
+
+
+            <div>
+
+              <h3>
+                Website Development
+              </h3>
+
+
+              <p>
+
+                Creating focused websites with a clear
+                structure and practical functionality for your needs.
+
+              </p>
+
+            </div>
+
+
+            <b>
+              ↗
+            </b>
+
+          </article>
+
+
+
+          <article class="service-item reveal">
+
+            <span>
+              02
+            </span>
+
+
+            <div class="service-icon">
+              ▣
+            </div>
+
+
+            <div>
+
+              <h3>
+                Responsive Web Design
+              </h3>
+
+
+              <p>
+
+                Building layouts that adapt perfectly across
+                phones, tablets, laptops, and desktops.
+
+              </p>
+
+            </div>
+
+
+            <b>
+              ↗
+            </b>
+
+          </article>
+
+
+
+          <article class="service-item reveal">
+
+            <span>
+              03
+            </span>
+
+
+            <div class="service-icon">
+              &lt;/&gt;
+            </div>
+
+
+            <div>
+
+              <h3>
+                Frontend Development
+              </h3>
+
+
+              <p>
+
+                Developing clean interfaces with HTML,
+                CSS, and JavaScript that feel straightforward to use.
+
+              </p>
+
+            </div>
+
+
+            <b>
+              ↗
+            </b>
+
+          </article>
+
+
+
+          <article class="service-item reveal">
+
+            <span>
+              04
+            </span>
+
+
+            <div class="service-icon">
+              ☷
+            </div>
+
+
+            <div>
+
+              <h3>
+                Backend Development
+              </h3>
+
+
+              <p>
+
+                Developing functional server-side features
+                and application logic as project requirements grow.
+
+              </p>
+
+            </div>
+
+
+            <b>
+              ↗
+            </b>
+
+          </article>
+
+
+
+          <article class="service-item reveal">
+
+            <span>
+              05
+            </span>
+
+
+            <div class="service-icon">
+              ▱
+            </div>
+
+
+            <div>
+
+              <h3>
+                Database Integration
+              </h3>
+
+
+              <p>
+
+                Connecting web applications with MySQL
+                databases to organize and work with information.
+
+              </p>
+
+            </div>
+
+
+            <b>
+              ↗
+            </b>
+
+          </article>
+
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+
+    <!-- ===================================================
+         SELECTED WORK
+    ==================================================== -->
+
+    <section
+      class="section work-section"
+      id="work"
+    >
+
+
+      <div class="container">
+
+
+        <div class="work-heading reveal">
+
+
+          <div>
+
+
+            <p class="work-label">
+
+              <span></span>
+
+              04 / SELECTED WORK
+
+            </p>
+
+
+            <h2>
+
+              Website development<br>
+
+              in
+
+              <em>
+                progress.
+              </em>
+
+            </h2>
+
+          </div>
+
+
+          <p>
+
+            These project spaces are ready for the work I'm building.<br>
+
+            Screenshots, details, and live links can be added<br>
+
+            as each project is completed.
+
+          </p>
+
+        </div>
+
+
+
+        <!-- =================================================
+             PROJECT GRID
+        ================================================== -->
+
+        <div class="projects-grid">
+
+
+
+          <!-- ===============================================
+               PROJECT 01 — MOTOMARKET
+          ================================================ -->
+
+          <article class="project-card reveal">
+
+
+            <div class="project-image image-one">
+
+
+              <img
+                src="moto.png"
+                alt="MotoMarket website project screenshot"
+              >
+
+
+              <p>
+
+                <span>
+                  ▣
+                </span>
+
+                PROJECT SCREENSHOT
+
+              </p>
+
+            </div>
+
+
+
+            <div class="project-info">
+
+
+              <small>
+
+                WEBSITE DEVELOPMENT
+
+                <b>
+                  /
+                </b>
+
+                01
+
+              </small>
+
+
+              <h3>
+
+                MotoMarket — Motorcycle Parts &amp; Services
+
+              </h3>
+
+
+              <p>
+
+                A responsive motorcycle marketplace interface
+                with products, services, search, cart, and
+                customer-focused navigation.
+
+              </p>
+
+
+
+              <footer>
+
+
+                <span>
+
+                  <i>
+                    HTML5
+                  </i>
+
+                  <i>
+                    CSS3
+                  </i>
+
+                  <i>
+                    JavaScript
+                  </i>
+
+                </span>
+
+
+                <a href="#contact">
+
+                  View Project
+
+                  <b>
+                    →
+                  </b>
+
+                </a>
+
+              </footer>
+
+            </div>
+
+          </article>
+
+
+
+          <!-- ===============================================
+               PROJECT 02 — HITOHOUSE
+          ================================================ -->
+
+          <article class="project-card reveal">
+
+
+            <div class="project-image image-two">
+
+
+              <img
+                src="hito.png"
+                alt="HitoHouse website project screenshot"
+              >
+
+
+              <p>
+
+                <span>
+                  ▣
+                </span>
+
+                PROJECT SCREENSHOT
+
+              </p>
+
+            </div>
+
+
+
+            <div class="project-info">
+
+
+              <small>
+
+                WEBSITE DEVELOPMENT
+
+                <b>
+                  /
+                </b>
+
+                02
+
+              </small>
+
+
+              <h3>
+
+                HitoHouse — Food Ordering Website
+
+              </h3>
+
+
+              <p>
+
+                A modern food ordering website concept focused
+                on menu browsing, customer accounts, reviews,
+                and cart interactions.
+
+              </p>
+
+
+
+              <footer>
+
+
+                <span>
+
+                  <i>
+                    HTML5
+                  </i>
+
+                  <i>
+                    CSS3
+                  </i>
+
+                  <i>
+                    JavaScript
+                  </i>
+
+                </span>
+
+
+                <a href="#contact">
+
+                  View Project
+
+                  <b>
+                    →
+                  </b>
+
+                </a>
+
+              </footer>
+
+            </div>
+
+          </article>
+
+
+        </div>
+
+
+
+        <p class="replace-note">
+
+          <span>
+            ☼
+          </span>
+
+          Selected work shown above —
+          more projects will be added as they are completed.
+
+        </p>
+
+      </div>
+
+    </section>
+
+
+
+    <!-- ===================================================
+         CONTACT
+    ==================================================== -->
+
+    <section
+      class="section contact-section"
+      id="contact"
+    >
+
+
+      <div
+        class="contact-glow contact-glow-top"
+        aria-hidden="true"
+      ></div>
+
+
+      <div
+        class="contact-glow contact-glow-bottom"
+        aria-hidden="true"
+      ></div>
+
+
+      <div
+        class="contact-dots contact-dots-left"
+        aria-hidden="true"
+      ></div>
+
+
+      <div
+        class="contact-dots contact-dots-right"
+        aria-hidden="true"
+      ></div>
+
+
+
+      <div class="container contact-grid">
+
+
+        <!-- CONTACT INFO -->
+
+        <div class="contact-copy reveal">
+
+
+          <p class="contact-label">
+
+            <span></span>
+
+            05 / CONTACT
+
+          </p>
+
+
+          <h2>
+
+            Have a project<br>
+
+            in
+
+            <em>
+              mind?
+            </em>
+
+          </h2>
+
+
+          <p>
+
+            Let's work together to create a clean,
+            functional, and responsive website.
+
+          </p>
+
+
+
+          <div class="contact-details">
+
+
+            <a href="tel:09635774709">
+
+
+              <span class="contact-icon">
+                ⌕
+              </span>
+
+
+              <span>
+
+                <small>
+                  PHONE
+                </small>
+
+                09635774709
+
+              </span>
+
+            </a>
+
+
+
+            <a href="mailto:earlypajo@gmail.com">
+
+
+              <span class="contact-icon">
+                ✉
+              </span>
+
+
+              <span>
+
+                <small>
+                  EMAIL
+                </small>
+
+                earlypajo@gmail.com
+
+              </span>
+
+            </a>
+
+
+          </div>
+
+        </div>
+
+
+
+        <!-- CONTACT FORM -->
+
+        <form
+          class="contact-form reveal"
+          id="contact-form"
+        >
+
+
+          <div class="form-row">
+
+
+            <label>
+
+              <span>
+                ♙
+              </span>
+
+              Name
+
+
+              <input
+                name="name"
+                type="text"
+                placeholder="Your name"
+                required
+              >
+
+            </label>
+
+
+
+            <label>
+
+              <span>
+                ✉
+              </span>
+
+              Email
+
+
+              <input
+                name="email"
+                type="email"
+                placeholder="you@example.com"
+                required
+              >
+
+            </label>
+
+          </div>
+
+
+
+          <label class="message-label">
+
+            <span>
+              ▣
+            </span>
+
+            Message
+
+
+            <textarea
+              name="message"
+              rows="5"
+              placeholder="Tell me a little about your project"
+              required
+            ></textarea>
+
+          </label>
+
+
+
+          <button
+            class="button button-primary"
+            type="submit"
+          >
+
+            <span>
+              ➤
+            </span>
+
+            Send Message
+
+            <b>
+              →
+            </b>
+
+          </button>
+
+
+
+          <p
+            class="form-note"
+            id="form-note"
+          >
+
+            <span>
+              ♙
+            </span>
+
+            Your message will be sent directly to my inbox.
+
+          </p>
+
+
+        </form>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+
+  <!-- =====================================================
+       FOOTER
+  ====================================================== -->
+
+  <footer class="site-footer">
+
+
+    <div class="container">
+
+
+      <a
+        class="brand"
+        href="#home"
+      >
+        EP<span>.</span>
+      </a>
+
+
+      <p>
+
+        ©
+
+        <span id="year"></span>
+
+        Earlnis Willan A. Pajo.
+
+        Built with intention.
+
+      </p>
+
+
+      <a href="#home">
+        Back to top ↑
+      </a>
+
+
+    </div>
+
+  </footer>
+
+
+
+  <!-- =====================================================
+       JAVASCRIPT
+  ====================================================== -->
+  <script
+  type="text/javascript"
+  src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"
+></script>
+
+<script>
+  emailjs.init({
+    publicKey: "E3jPfYmvKj_f2FYOW"
+  });
+</script>
+
+<script src="scripts/main.js"></script>
+
+  
+
+
+</body>
+</html>
